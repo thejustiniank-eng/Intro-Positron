@@ -1,0 +1,25 @@
+---
+title: "W07-Reflection Essay-Introduction to Positron"
+author: "Isaiah Kirkpatrick"
+date: "2026-06-28"
+format:
+  html:
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    code-link: true
+    embed-resources: true
+editor: visual
+execute:
+  freeze: auto
+---
+
+# Reflection on W07 Introduction to Positron
+
+## Positron Compared with RStudio
+
+**Prompt:** Based on what you learned from Step 1 and Step 3, what do you like about Positron compared with RStudio?
+
+**Response:** Compared to RStudio, I prefer Positron's cleaner and more modern UI that still provides the tools RStudio contains. It's also better in that it supports various programming languages and uses AI tools directly. This makes it easier to complete tasks without constantly jumping between applications.
+
+## Using AI in Positron
